@@ -36,10 +36,10 @@ Besoin d'être au plus prêt de ce qui peut rendre les apprentissages plus effic
 - le livre https://books.google.fr/books?id=Pz0oDwAAQBAJ propose des pistes intéressantes. 
 L'idée serait de proposer une "pépinière de maturation de projets" qui pourraient ensuite passer à une phase
 * développements rapides de POC
-- soit être proposés à des étudiants dans le cadre de projets
-- des "summers of code"
-- à l'équipe de dev...
-- Il pourrait y avoir deux fois par ans une "foire aux projets" (correspondant à des projets de fin d'année ou de second semestre)
+    * soit être proposés à des étudiants dans le cadre de projets
+    * des "summers of code"
+    * à l'équipe de dev...
+    * Il pourrait y avoir deux fois par ans une "foire aux projets" (correspondant à des projets de fin d'année ou de second semestre)
 * validation du POC (expérience pédagogique)
 * intégration - déploiement du POC. 
 
