@@ -56,14 +56,23 @@ L'idée serait de proposer une "pépinière de maturation de projets" qui pourra
 Il s'agit de communautés épistémiques. 
 
 * Pour l'instant il y a 4-5 embryons de communautés possibles 
-      * *Maths* 
-              * *leaders* Etienne Sandier - David Doyen 
-              * *membres* Magdalena Kobylanski 
+    * **Maths** 
+        * *leaders* Etienne Sandier - David Doyen 
+        * **Maths en L1**
+        * **Maths en 6ème - programme 2019-2020**
+        * **Maths en 5ème - programme 2019-2020**
+        * **Maths en 4ème - programme 2019-2020**
+        * **Maths en 3ème - programme 2019-2020**
+        * **Maths en Terminale**
+        * **Maths en L1**
+             * **programme UPEM**
+        * ** Stats en Psycho**      
              
-      * *Informatique*
-              * *leaders* Nicolas Bouillot, Antoine Meyer
-              * *membres* Dominique Revuz, 
-      * *Physique*
+    * *Informatique*
+        *
+        * *leaders* Nicolas Bouillot, Antoine Meyer
+        * *membres* Dominique Revuz, 
+    * *Physique*
               *Mécanique*
               *Optique*  
 
