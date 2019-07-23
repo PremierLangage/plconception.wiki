@@ -60,7 +60,7 @@ Il s'agit de communautés éditoriales (il y a des principes et des contraintes 
         * *leaders* Etienne Sandier - David Doyen 
         * **Maths en L1**
         * **Maths en 6ème**
-            * *programme 2019-2020* 
+             * *programme 2019-2020* 
                   * *Académie de....*
                   * *Collège de...*
                   * *Classe de...*
@@ -72,34 +72,35 @@ Il s'agit de communautés éditoriales (il y a des principes et des contraintes 
                   * *Classe de...*
                   * *IREM de...*
         * **Maths en 4ème**
-              * *programme 2019-2020* 
+             * *programme 2019-2020* 
                   * *Académie de....*
                   * *Collège de...*
                   * *Classe de...*
                   * *IREM de...*
         * **Maths en 3ème**
-               * *programme 2019-2020* 
+             * *programme 2019-2020* 
                   * *Académie de....*
                   * *Collège de...*
                   * *Classe de...*
                   * *IREM de...*
         * **Maths en Terminale**
-               * *programme 2019-2020* 
+             * *programme 2019-2020* 
                   * *Académie de....*
                   * *Collège de...*
                   * *Classe de...*
                   * *IREM de...*
         * **Maths en L1**
              * **programme UPEM**
-        * ** Stats en Psycho**      
+        * **Stats en Psycho**      
              
-    * *Informatique*
-        *
+    * **Informatique**
+        * **en L1**
         * *leaders* Nicolas Bouillot, Antoine Meyer
-        * *membres* Dominique Revuz, 
-    * *Physique*
-             * *Mécanique*
-             * *Optique*  
+        * *membres* Dominique Revuz, Olivier Champalle, Nicolas Borie, David Doyen...
+ 
+    * **Physique**
+        * *Mécanique*
+        * *Optique*  
 
  
 
