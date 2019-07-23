@@ -56,7 +56,9 @@ L'idée serait de proposer une "pépinière de maturation de projets" qui pourra
 Il s'agit de communautés éditoriales (il y a des principes et des contraintes éditoriales disciplinaires) et  épistémiques. 
 
 * Pour l'instant il y a 4-5 embryons de communautés possibles 
-    * **Maths**   *leaders éditoriaux* Etienne Sandier - David Doyen  *Team builder* MK
+    * **Maths**   
+       *leaders éditoriaux* Etienne Sandier - David Doyen  
+       *Team builder* MK
         * **Maths en 6ème**
              * *programme 2019-2020* 
                   * *Académie de....*
