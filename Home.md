@@ -53,17 +53,42 @@ L'idée serait de proposer une "pépinière de maturation de projets" qui pourra
 - un modèle avec des prestataires n'est pas impossible (si certains ont de l'argent à dépenser, pourquoi pas)
 
 ## Les communautés des créateurs de ressources
-Il s'agit de communautés épistémiques. 
+Il s'agit de communautés éditoriales (il y a des principes et des contraintes éditoriales disciplinaires) et  épistémiques. 
 
 * Pour l'instant il y a 4-5 embryons de communautés possibles 
     * **Maths** 
         * *leaders* Etienne Sandier - David Doyen 
         * **Maths en L1**
-        * **Maths en 6ème - programme 2019-2020**
-        * **Maths en 5ème - programme 2019-2020**
-        * **Maths en 4ème - programme 2019-2020**
-        * **Maths en 3ème - programme 2019-2020**
+        * **Maths en 6ème**
+            * *programme 2019-2020* 
+                  * *Académie de....*
+                  * *Collège de...*
+                  * *Classe de...*
+                  * *IREM de...*
+        * **Maths en 5ème**
+             * *programme 2019-2020* 
+                  * *Académie de....*
+                  * *Collège de...*
+                  * *Classe de...*
+                  * *IREM de...*
+        * **Maths en 4ème**
+              * *programme 2019-2020* 
+                  * *Académie de....*
+                  * *Collège de...*
+                  * *Classe de...*
+                  * *IREM de...*
+        * **Maths en 3ème**
+               * *programme 2019-2020* 
+                  * *Académie de....*
+                  * *Collège de...*
+                  * *Classe de...*
+                  * *IREM de...*
         * **Maths en Terminale**
+               * *programme 2019-2020* 
+                  * *Académie de....*
+                  * *Collège de...*
+                  * *Classe de...*
+                  * *IREM de...*
         * **Maths en L1**
              * **programme UPEM**
         * ** Stats en Psycho**      
@@ -73,8 +98,8 @@ Il s'agit de communautés épistémiques.
         * *leaders* Nicolas Bouillot, Antoine Meyer
         * *membres* Dominique Revuz, 
     * *Physique*
-              *Mécanique*
-              *Optique*  
+             * *Mécanique*
+             * *Optique*  
 
  
 
