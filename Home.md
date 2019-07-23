@@ -32,8 +32,8 @@ Prise en charge en 2019-2020
 ### Vision
 Définir des cycles courts et peu coûteux pour tester des POCs et des cycles rapides pour l'intégration et le déploiement. 
 Besoin d'être au plus prêt de ce qui peut rendre les apprentissages plus efficaces. Pour cela il faudrait 
-* prévoir des mécanismes mettant en jeu des enseignants (voir des chercheurs en science de l'education, en didactiques...) pour les aider à construction de cahier des charges pour des POCs. 
-- le livre https://books.google.fr/books?id=Pz0oDwAAQBAJ propose des pistes intéressantes. 
+* **Une pépinière de POCs** prévoir des mécanismes mettant en jeu des enseignants (voir des chercheurs en science de l'education, en didactiques...) pour les aider à construction de cahier des charges pour des POCs. 
+/le livre https://books.google.fr/books?id=Pz0oDwAAQBAJ propose des pistes intéressantes/
 L'idée serait de proposer une "pépinière de maturation de projets" qui pourraient ensuite passer à une phase
 * développements rapides de POC
     * soit être proposés à des étudiants dans le cadre de projets
