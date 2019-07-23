@@ -18,10 +18,15 @@ le CRI?
 Besoin de décharge pour les profs séniors
 Besoin un peu moins de 20 k€/an et par apprenti. Idéalement besoin de 4 apprentis (recrutés pour 2 ans renouvelable tous les deux ans)
 
-Prise en charge: 
-- l'UFR de maths, l'UFR d'info
+Prise en charge en 2018-2019 
+- l'UPEM à travers l'UFR de maths, l'UFR d'info
 - le projet "Wévo" 
-- l'UPEM
+
+Prise en charge en 2019-2020
+- l'UPEM 
+- le projet "Wévo"
+- le projet "Wéd"
+- recherche d'autres sources de financement
 
 ## La communauté de conception
 ### Vision
@@ -29,7 +34,7 @@ Définir des cycles courts et peu coûteux pour tester des POCs et des cycles ra
 Besoin d'être au plus prêt de ce qui peut rendre les apprentissages plus efficaces. Pour cela il faudrait 
 * prévoir des mécanismes mettant en jeu des enseignants (voir des chercheurs en science de l'education, en didactiques...) pour les aider à construction de cahier des charges pour des POCs. 
 - le livre https://books.google.fr/books?id=Pz0oDwAAQBAJ propose des pistes intéressantes. 
-L'idée serait de proposer une "pépinière de maturation de projet" qui pourraient ensuite 
+L'idée serait de proposer une "pépinière de maturation de projets" qui pourraient ensuite passer à une phase
 * développements rapides de POC
 - soit être proposés à des étudiants dans le cadre de projets
 - des "summers of code"
@@ -50,7 +55,19 @@ L'idée serait de proposer une "pépinière de maturation de projet" qui pourrai
 ## Les communautés des créateurs de ressources
 Il s'agit de communautés épistémiques. 
 
+* Pour l'instant il y a 4-5 embryons de communautés possibles 
+      * *Maths* 
+              * *leaders* Etienne Sandier - David Doyen 
+              * *membres* Magdalena Kobylanski 
+             
+      * *Informatique*
+              * *leaders* Nicolas Bouillot, Antoine Meyer
+              * *membres* Dominique Revuz, 
+      * *Physique*
+              *Mécanique*
+              *Optique*  
 
+ 
 
 Nous nous appuyons sur la caractérisation proposé par le 
 MOOC leaders in learning https://www.classcentral.com/course/edx-leaders-of-learning-2027. 
@@ -60,5 +77,5 @@ Dans ce cours une classification des (environnements/préférences/styles) d'(ap
 ## Objectif de construction
 
 
-## modalité de construction
-## planification de la construction
+## Modalité de construction
+## Planification de la construction
