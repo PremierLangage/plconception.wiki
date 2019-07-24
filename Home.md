@@ -1,4 +1,8 @@
+
+
 Welcome to the plconception wiki!
+
+
 # Communautés
 Pour être pérenne, PL doit pouvoir soutenir d'une part mais aussi  répondre au besoin et aider à structurer différents types de communautés. 
 
