@@ -9,12 +9,18 @@ Pour ce qui est de la partie finale (Release Manager- maintien des paquets debia
 
 
 ### Modèle économique :
-Besoin de décharge pour les profs séniors Besoin un peu moins de 20 k€/an et par apprenti. Idéalement besoin de 4 apprentis (recrutés pour 2 ans renouvelable tous les deux ans)
+Besoin de décharge pour les profs séniors.
+Besoin d'environ 20 k€/an et par apprenti. Idéalement besoin de 4 apprentis (recrutés pour 2 ans renouvelable tous les deux ans) pendant 4 ans. Ensuite on verra. 
 
 #### Prise en charge en 2018-2019
 
-l'UPEM à travers l'UFR de maths, l'UFR d'info
-le projet "Wévo"
+* l'UPEM directement et à travers l'UFR de maths, l'UFR d'info
+     * prise en charge complète d'un apprenti par l'université dans le cadre du projet "PL" (environ 20k€)
+     * prise en charge de la partie "salaire" d'un apprenti par l'ufr d'info (environ 15k€)
+* le projet "Wévo" 
+     * taxe de deux apprentis (environ 10 k€) par le ministère via le projet "Wévo"
+     * 64h etd x 3 comme contribution de l'établissement au projet "Wévo"
+     * (environ 15 k€) de contribution de l'UFR de maths dans le cadre du projet "Wévo"
 
 #### Prise en charge en 2019-2020
 
