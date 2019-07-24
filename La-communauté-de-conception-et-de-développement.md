@@ -16,7 +16,7 @@ L'idée serait de proposer une "pépinière de maturation de projets" qui pourra
 * intégration - déploiement du POC. 
 
 ### Modèle structurel 
-- Condition 1: ne pas interdire, toutes les idées (sur fonds propres) ont le droit d'être développées et  
+- Condition 1: ne pas interdire, toutes les idées (sur fonds propres) ont le droit d'être développées et intégrées si elles répondent aux normes d'intégration. 
 - Condition 2: définir les conditions d'intégration  et de déploiement d'un développement original
 - Condition 3: créer une organisation cf.  https://books.google.fr/books?id=Pz0oDwAAQBAJ pour faire émerger les bonnes idées
 
