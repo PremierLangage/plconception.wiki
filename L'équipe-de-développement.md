@@ -110,7 +110,7 @@ recherche d'autres sources de financement
 
 2. **Objectifs du projet**
 
-*Énumérez les objectifs de votre projet et utilisez smart comme guide pour définir vos objectifs:
+* *Énumérez les objectifs de votre projet et utilisez smart comme guide pour définir vos objectifs:
     * S - Spécifique (l'objectif n'évoque qu'une impression dans votre esprit)
     * M - Mesurable (vous pouvez déterminer le niveau d'objectif atteint)
     * A - Atteignable (cet objectif n'est pas impossible)
