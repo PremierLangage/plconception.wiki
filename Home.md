@@ -19,55 +19,7 @@ C'est pour cela que l'on souhaite faire vivre toute une communauté de conceptio
 
 
 ### [les communautés de création et d'utilisation de ressources](https://github.com/PremierLangage/plconception/wiki/Les-communaut%C3%A9s-de-cr%C3%A9ation-et-d'utilisation-de-ressources)
-Il s'agit de communautés éditoriales (il y a des principes et des contraintes éditoriales disciplinaires) et  épistémiques (qui demandent, produisent dans un environnement adapté, utilisent et font de la curation de ressources) 
-
-* Pour l'instant il y a 4-5 embryons de communautés possibles 
-    * **Maths**   
-       *leaders éditoriaux* Etienne Sandier - David Doyen  
-       *Team builder* MK
-        * **Maths en 6ème**
-             * *programme 2019-2020* 
-                  * *Académie de....*
-                  * *Collège de...*
-                  * *Classe de...*
-                  * *IREM de...*
-        * **Maths en 5ème**
-             * *programme 2019-2020* 
-                  * *Académie de....*
-                  * *Collège de...*
-                  * *Classe de...*
-                  * *IREM de...*
-        * **Maths en 4ème**
-             * *programme 2019-2020* 
-                  * *Académie de....*
-                  * *Collège de...*
-                  * *Classe de...*
-                  * *IREM de...*
-        * **Maths en 3ème**
-             * *programme 2019-2020* 
-                  * *Académie de....*
-                  * *Collège de...*
-                  * *Classe de...*
-                  * *IREM de...*
-        * **Maths en Terminale**
-             * *programme 2019-2020* 
-                  * *Académie de....*
-                  * *Collège de...*
-                  * *Classe de...*
-                  * *IREM de...*
-        * **Maths en L1**
-             * **programme UPEM**
-        * **Stats en Psycho**      
-             
-    * **Informatique**
-        * **en L1**
-        * *leaders* Nicolas Bouillot, Antoine Meyer
-        * *membres* Dominique Revuz, Olivier Champalle, Nicolas Borie, David Doyen...
- 
-    * **Physique**
-        * *Mécanique*
-        * *Optique*  
-
+Il s'agit de communautés épistémiques (liées à la connaissance d'une discipline) ou territoriales (liées par l'appartenance à une même université). 
  
 
 Nous nous appuyons sur la caractérisation proposé par le 
