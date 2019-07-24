@@ -7,7 +7,7 @@ Welcome to the plconception wiki!
 
 Pour être pérenne, PL doit pouvoir soutenir d'une part mais aussi  répondre au besoin et aider à structurer différents types de communautés et d'équipes. 
 
-### L'équipe de développement 
+### [L'équipe de développement](https://github.com/PremierLangage/plconception/wiki/L'%C3%A9quipe-de-d%C3%A9veloppement) 
 
 ## La communauté de conception
 ### Vision
