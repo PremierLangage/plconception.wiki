@@ -17,8 +17,8 @@ L'idée serait, par exemple, de proposer une "pépinière de maturation de proje
 
 ### Modèle structurel 
 - Condition 1: ne pas interdire, toutes les idées (sur fonds propres) ont le droit d'être développées et intégrées si elles répondent aux normes d'intégration. 
-- Condition 2: définir les conditions d'intégration  et de déploiement d'un développement original
-- Condition 3: créer une organisation cf.  https://books.google.fr/books?id=Pz0oDwAAQBAJ pour faire émerger les bonnes idées
+- Condition 2: définir les conditions d'intégration  et de déploiement d'un développement original.
+- Condition 3: créer une organisation cf.  https://books.google.fr/books?id=Pz0oDwAAQBAJ pour faire émerger les bonnes idées.
 
 ### Modèle économique 
 - les modèles "utiliser la ressource étudiant et la ressource prof" est privilégié.
