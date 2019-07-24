@@ -1,3 +1,5 @@
+L'objectif de la plate-forme étant de proposer un middle-wear permettant d'intégrer le mieux possible la puissance de l'informatique, du web et de la recherche au service du prof et des élèves en utilisant au mieux les moyens du libre et de la mise en commun de ressources, il est évidant que la conception ne peut rester l'apanage de quelques-uns. 
+C'est pour cela que l'on souhaite faire vivre toute une communauté de conception et de développement. 
 
 ### Vision
 Définir des cycles courts et peu coûteux pour tester des POCs et des cycles rapides pour l'intégration et le déploiement. 
