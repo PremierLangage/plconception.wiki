@@ -14,7 +14,7 @@ Cette équipe porte la vision initiale de la plate-forme et définit les objecti
 Cette équipe développe la partie support de la plate-forme en s'efforçant d'atteindre les meilleurs standards. 
 
 ### [La communauté de conception et de développement](https://github.com/PremierLangage/plconception/wiki/Les-communaut%C3%A9s-de-cr%C3%A9ation-et-d%27utilisation-de-ressources)
-L'objectif de la plate-forme étant de proposer un middle-wear permettant d'intégrer le mieux possible la puissance de l'informatique, du web et de la recherche au service du prof et des élèves en utilisant au mieux les moyens du libre et de la mise en commun de ressources, il est évidant que la conception ne peut rester l'apanage de quelques-uns. 
+L'objectif de la plate-forme étant de proposer un middleware permettant d'intégrer le mieux possible la puissance de l'informatique, du web et de la recherche au service du prof et des élèves en utilisant au mieux les moyens du libre et de la mise en commun de ressources, il est évidant que la conception ne peut rester l'apanage de quelques-uns. 
 C'est pour cela que l'on souhaite faire vivre toute une communauté de conception et de développement. 
 
 
