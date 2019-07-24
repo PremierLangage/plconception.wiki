@@ -9,6 +9,9 @@ Pour être pérenne, PL doit pouvoir soutenir d'une part mais aussi  répondre a
 
 ### [L'équipe de développement](https://github.com/PremierLangage/plconception/wiki/L'%C3%A9quipe-de-d%C3%A9veloppement) 
 
+Cette équipe développe la partie support de la plate-forme en s'efforçant d'atteindre les meilleurs standards. 
+
+
 ## La communauté de conception
 ### Vision
 Définir des cycles courts et peu coûteux pour tester des POCs et des cycles rapides pour l'intégration et le déploiement. 
