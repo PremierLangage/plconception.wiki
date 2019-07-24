@@ -61,7 +61,7 @@ Cette équipe porte la vision initiale de la plate-forme et définit les objecti
 
 9. **Procédures de prise de décision**
 
-*How will your team make key decisions? Will you have a formal procedure?*
+*Comment votre équipe va-t-elle prendre des décisions clés? Aurez-vous une procédure formelle?
 
 10. **Membres peu efficace** 
 
@@ -73,16 +73,25 @@ Cette équipe porte la vision initiale de la plate-forme et définit les objecti
 
 ## Le projet
 
-1. Titre du projet
+1. **Titre du projet**
 
-2. Objectif du projet
+*Quel est le titre de votre projet?*
 
-3. Livrables du projet 
+2. **Objectifs du projet**
+
+*Énumérez les objectifs de votre projet et utilisez smart comme guide pour définir vos objectifs:
+S - Spécifique (l'objectif n'évoque qu'une impression dans votre esprit)
+M - Mesurable (vous pouvez déterminer le niveau d'objectif atteint)
+A - Atteignable (cet objectif n'est pas impossible)
+R - Pertinent (cet objectif est important pour la réussite de votre projet)
+T - Limité dans le temps (cet objectif doit être atteint par une heure connue)*
+
+3. **Livrables du projet** 
 
 ## Le calendrier
 
-1. Plage de disponibilité habituelle des membres de l'équipe
+1. **Plage de disponibilité habituelle des membres de l'équipe**
 
-2. Deadlines en conflit
+2. **Deadlines en conflit**
 
-3. Deadline du projet
+3. **Deadline du projet**
