@@ -1,0 +1,23 @@
+
+### Vision
+Définir des cycles courts et peu coûteux pour tester des POCs et des cycles rapides pour l'intégration et le déploiement. 
+Besoin d'être au plus prêt de ce qui peut rendre les apprentissages plus efficaces. Pour cela il faudrait 
+* **Une pépinière de POCs** prévoir des mécanismes mettant en jeu des enseignants (voir des chercheurs en science de l'education, en didactiques...) pour les aider à construction de cahier des charges pour des POCs. 
+*le livre https://books.google.fr/books?id=Pz0oDwAAQBAJ propose des pistes intéressantes*.
+L'idée serait de proposer une "pépinière de maturation de projets" qui pourraient ensuite passer à une phase
+* développements rapides de POC
+    * soit être proposés à des étudiants dans le cadre de projets
+    * des "summers of code"
+    * à l'équipe de dev...
+    * Il pourrait y avoir deux fois par ans une "foire aux projets" (correspondant à des projets de fin d'année ou de second semestre)
+* validation du POC (expérience pédagogique)
+* intégration - déploiement du POC. 
+
+### Modèle structurel 
+- Condition 1: ne pas interdire, toutes les idées (sur fonds propres) ont le droit d'être développées et  
+- Condition 2: définir les conditions d'intégration  et de déploiement d'un développement original
+- Condition 3: créer une organisation cf.  https://books.google.fr/books?id=Pz0oDwAAQBAJ pour faire émerger les bonnes idées
+
+### Modèle économique 
+- les modèles "utiliser la ressource étudiant et la ressource prof" est privilégié.
+- un modèle avec des prestataires n'est pas impossible (si certains ont de l'argent à dépenser, pourquoi pas)
