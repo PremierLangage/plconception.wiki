@@ -33,11 +33,11 @@ Cette équipe porte la vision initiale de la plate-forme et définit les objecti
 
 2. **Présidence des réunions**
 
-* Qui présidera les réunions d'équipe et comment cette personne est-elle devenue présidente? Ferez-vous une rotation de ce rôle?*
+*Qui présidera les réunions d'équipe et comment cette personne est-elle devenue présidente? Ferez-vous une rotation de ce rôle?*
 
 3. **Secrétaire de séances**
 
-* Qui enregistrera les faits, les conclusions et les actions au fur et à mesure qu'ils se produisent lors des réunions d'équipe et comment cette personne est-elle devenue secrétaire de séance? Ferez-vous une rotation de ce rôle?*
+*Qui enregistrera les faits, les conclusions et les actions au fur et à mesure qu'ils se produisent lors des réunions d'équipe et comment cette personne est-elle devenue secrétaire de séance? Ferez-vous une rotation de ce rôle?*
 
 4. **Logistique**
 
