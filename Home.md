@@ -7,7 +7,7 @@ Welcome to the plconception wiki!
 
 Pour être pérenne, PL doit pouvoir soutenir d'une part mais aussi  répondre au besoin et aider à structurer différents types de communautés et d'équipes. 
 
-### [L'équipe de conception] 
+### [L'équipe de conception](https://github.com/PremierLangage/plconception/wiki/L'%C3%A9quipe-de-conception) 
 Cette équipe porte la vision initiale de la plate-forme et définit les objectifs prioritaires. 
 
 ### [L'équipe de développement](https://github.com/PremierLangage/plconception/wiki/L'%C3%A9quipe-de-d%C3%A9veloppement) 
