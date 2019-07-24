@@ -2,18 +2,18 @@ L'objectif de la plate-forme étant de proposer un middle-wear permettant d'int�
 C'est pour cela que l'on souhaite faire vivre toute une communauté de conception et de développement. 
 
 ### Vision
-Définir des cycles courts et peu coûteux pour tester des POCs et des cycles rapides pour l'intégration et le déploiement. 
+Définir des cycles courts et peu coûteux pour tester des POCs (Proof Of Concepts)  et des cycles rapides pour l'intégration et le déploiement. 
 Besoin d'être au plus prêt de ce qui peut rendre les apprentissages plus efficaces. Pour cela il faudrait 
 * **Une pépinière projets de POCs** prévoir des mécanismes mettant en jeu des enseignants (voir des chercheurs en science de l'education, en didactiques...) pour les aider à construction de cahier des charges pour des POCs. 
 *le livre https://books.google.fr/books?id=Pz0oDwAAQBAJ propose des pistes intéressantes*.
 L'idée serait de proposer une "pépinière de maturation de projets" qui pourraient ensuite passer à une phase de dévelloppement
-* développements rapides de POC
+* **développements rapides de POCs**
     * soit être proposés à des étudiants dans le cadre de projets
     * des "summers of code"
     * à l'équipe de dev...
     * Il pourrait y avoir deux fois par ans une "foire aux projets" (correspondant à des projets de fin d'année ou de second semestre)
-* validation du POC (expérience pédagogique)
-* intégration - déploiement du POC. 
+* **validation du POC** (expérience pédagogique)
+* **intégration - déploiement du POC**. 
 
 ### Modèle structurel 
 - Condition 1: ne pas interdire, toutes les idées (sur fonds propres) ont le droit d'être développées et intégrées si elles répondent aux normes d'intégration. 
