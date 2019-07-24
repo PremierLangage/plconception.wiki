@@ -6,7 +6,7 @@ Définir des cycles courts et peu coûteux pour tester des POCs (Proof Of Concep
 Besoin d'être au plus prêt de ce qui peut rendre les apprentissages plus efficaces. Pour cela il faudrait 
 * **Une pépinière projets de POCs** prévoir des mécanismes mettant en jeu des enseignants (voir des chercheurs en science de l'education, en didactiques...) pour les aider à construction de cahier des charges pour des POCs. 
 *le livre https://books.google.fr/books?id=Pz0oDwAAQBAJ propose des pistes intéressantes*.
-L'idée serait de proposer une "pépinière de maturation de projets" qui pourraient ensuite passer à une phase de dévelloppement
+L'idée serait, par exemple, de proposer une "pépinière de maturation de projets" qui pourraient ensuite passer à une phase de dévelloppement
 * **développements rapides de POCs**
     * soit être proposés à des étudiants dans le cadre de projets
     * des "summers of code"
