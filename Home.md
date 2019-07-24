@@ -19,7 +19,7 @@ C'est pour cela que l'on souhaite faire vivre toute une communauté de conceptio
 
 
 ### [les communautés de création et d'utilisation de ressources](https://github.com/PremierLangage/plconception/wiki/Les-communaut%C3%A9s-de-cr%C3%A9ation-et-d'utilisation-de-ressources)
-Il s'agit de communautés épistémiques (liées à la connaissance d'une discipline) ou territoriales (liées par l'appartenance à une même université). 
+Il s'agit de communautés épistémiques (liées à la connaissance d'une discipline) ou territoriales (liées par l'appartenance à une même université, une même académie...) 
  
 
 Nous nous appuyons sur la caractérisation proposé par le 
