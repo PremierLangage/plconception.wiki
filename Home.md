@@ -18,7 +18,7 @@ L'objectif de la plate-forme étant de proposer un middle-wear permettant d'int�
 C'est pour cela que l'on souhaite faire vivre toute une communauté de conception et de développement. 
 
 
-## Les communautés des créateurs de ressources
+### [Les communautés des création et d'utilisation de ressources](https://github.com/PremierLangage/plconception/wiki/Les-communautés-des-création-et-d'utilisation-de-ressources)
 Il s'agit de communautés éditoriales (il y a des principes et des contraintes éditoriales disciplinaires) et  épistémiques (qui demandent, produisent dans un environnement adapté, utilisent et font de la curation de ressources) 
 
 * Pour l'instant il y a 4-5 embryons de communautés possibles 
