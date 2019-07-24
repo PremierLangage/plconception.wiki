@@ -1,6 +1,6 @@
 Il s'agit de communautés épistémiques (liées à la connaissance d'une discipline) ou territoriales (liées par l'appartenance à une même université). 
 
-Elles qui sont structurées par leur discipline, par des projets, par des WIMS-PL-athon de production de ressources, et des équipes éditoriales. (il y a des principes et des contraintes éditoriales disciplinaires). 
+Elles qui sont structurées par leur discipline, par des projets, par des WIMS-PL-athon de production de ressources et des équipes éditoriales. (Il y a des principes et des contraintes éditoriales disciplinaires). 
 
 Ces communautés produisent des demandes d'exercices ou d'activité ou de POC, participent au développement des exercices, activités ou POC, les utilisent et font de la curation de ces ressources.  
 
