@@ -111,11 +111,11 @@ recherche d'autres sources de financement
 2. **Objectifs du projet**
 
 *Énumérez les objectifs de votre projet et utilisez smart comme guide pour définir vos objectifs:
-S - Spécifique (l'objectif n'évoque qu'une impression dans votre esprit)
-M - Mesurable (vous pouvez déterminer le niveau d'objectif atteint)
-A - Atteignable (cet objectif n'est pas impossible)
-R - Pertinent (cet objectif est important pour la réussite de votre projet)
-T - Limité dans le temps (cet objectif doit être atteint par une heure connue)*
+    * S - Spécifique (l'objectif n'évoque qu'une impression dans votre esprit)
+    * M - Mesurable (vous pouvez déterminer le niveau d'objectif atteint)
+    * A - Atteignable (cet objectif n'est pas impossible)
+    * R - Pertinent (cet objectif est important pour la réussite de votre projet)
+    * T - Limité dans le temps (cet objectif doit être atteint par une heure connue)*
 
 3. **Livrables du projet** 
 
