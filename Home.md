@@ -3,10 +3,11 @@
 Welcome to the plconception wiki!
 
 
-# Communautés
-Pour être pérenne, PL doit pouvoir soutenir d'une part mais aussi  répondre au besoin et aider à structurer différents types de communautés. 
+# Communautés et équipes 
 
-## 
+Pour être pérenne, PL doit pouvoir soutenir d'une part mais aussi  répondre au besoin et aider à structurer différents types de communautés et d'équipes. 
+
+### L'équipe de développement 
 
 ## La communauté de conception
 ### Vision
@@ -33,7 +34,7 @@ L'idée serait de proposer une "pépinière de maturation de projets" qui pourra
 - un modèle avec des prestataires n'est pas impossible (si certains ont de l'argent à dépenser, pourquoi pas)
 
 ## Les communautés des créateurs de ressources
-Il s'agit de communautés éditoriales (il y a des principes et des contraintes éditoriales disciplinaires) et  épistémiques. 
+Il s'agit de communautés éditoriales (il y a des principes et des contraintes éditoriales disciplinaires) et  épistémiques (qui demandent, produisent dans un environnement adapté, utilisent et font de la curation de ressources) 
 
 * Pour l'instant il y a 4-5 embryons de communautés possibles 
     * **Maths**   
