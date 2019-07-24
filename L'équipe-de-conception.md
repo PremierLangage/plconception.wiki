@@ -61,7 +61,7 @@ Cette équipe porte la vision initiale de la plate-forme et définit les objecti
 
 9. **Procédures de prise de décision**
 
-*Comment votre équipe va-t-elle prendre des décisions clés? Aurez-vous une procédure formelle?
+*Comment votre équipe va-t-elle prendre des décisions clés? Aurez-vous une procédure formelle?*
 
 10. **Membres peu efficace** 
 
