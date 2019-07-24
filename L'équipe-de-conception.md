@@ -9,6 +9,15 @@ Cette équipe porte la vision initiale de la plate-forme et définit les objecti
 
 *Liste des membres et coordonnées*
 
+| NOM prénom      |   email         |      identifiant github |
+| :-------------- | :-------------- | :---------------------- |
+| REVUZ Dominique | | |
+| BORIE Nicolas| | |
+| KOBYLANSKI Magdalena | | | 
+| SANDIER Etienne | | | 
+
+
+
 2. **Les objectifs**
 
 *Quels résultats votre équipe souhaite-t-elle atteindre, par exemple si vous faites partie d'une équipe d'étudiants, quelle note votre équipe veut-elle atteindre? Tous les membres de l'équipe doivent être d'accord sur ce point. Quels autres résultats de développement personnel ou professionnel votre équipe souhaite-t-elle atteindre?* 
