@@ -88,10 +88,25 @@ T - Limité dans le temps (cet objectif doit être atteint par une heure connue)
 
 3. **Livrables du projet** 
 
+*Quels sont les livrables votre projet? Quels sont les résultats attendus du projet?*
+
 ## Le calendrier
 
-1. **Plage de disponibilité habituelle des membres de l'équipe**
+*Préparez les éléments suivants sous forme de liste et / ou d’étapes.
+Ce calendrier servira de base pour établir un calendrier de projet approprié.*
 
-2. **Deadlines en conflit**
+1. **Disponibilité habituelle des membres de l'équipe**
 
-3. **Deadline du projet**
+*Quand les membres de l'équipe ont-ils du temps libre, à partir de leurs propres horaires hebdomadaires? Celles-ci peuvent être des heures de réunion potentielles. Notez également les jours spécifiques où les membres de l'équipe ne seront pas disponibles en raison d'un autre engagement.*
+
+2. **Délais contradictoires**
+
+*Identifiez les dates et / ou les périodes auxquelles certains ou tous les membres de l'équipe peuvent avoir besoin de suspendre les travaux sur le projet en raison d'autres engagements.*
+
+3. **Délais du projet**
+
+*Notez toutes les échéances concernant votre projet. Identifiez les étapes clés et assurez-vous de les respecter.*
+
+4. **L'heure de rendez-vous**
+
+*Identifiez et convenez d’un rendez-vous régulier (hebdomadaire?).*
