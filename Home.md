@@ -21,12 +21,6 @@ C'est pour cela que l'on souhaite faire vivre toute une communauté de conceptio
 ### [les communautés de création et d'utilisation de ressources](https://github.com/PremierLangage/plconception/wiki/Les-communaut%C3%A9s-de-cr%C3%A9ation-et-d'utilisation-de-ressources)
 Il s'agit de communautés épistémiques (liées à la connaissance d'une discipline) ou territoriales (liées par l'appartenance à une même université, une même académie...) 
  
-
-Nous nous appuyons sur la caractérisation proposé par le 
-MOOC leaders in learning https://www.classcentral.com/course/edx-leaders-of-learning-2027. 
-Dans ce cours une classification des (environnements/préférences/styles) d'(apprentissage/enseignement) est faite suivant deux axes, l'un horizontal (hiérarchique, distribué) l'autre vertical (individuel, collectif). 
-
-
 ## Objectif de construction
 
 
