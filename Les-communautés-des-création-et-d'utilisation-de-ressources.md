@@ -1,8 +1,8 @@
 Il s'agit de communautés épistémiques (liées à la connaissance d'une discipline) ou territoriales (liées par l'appartenance à une même université). 
 
-Elles qui sont structurées par des projets et des équipes éditoriales. 
+Elles qui sont structurées par des projets et des équipes éditoriales(il y a des principes et des contraintes éditoriales disciplinaires). 
 
-Il s'agit de communautés éditoriales (il y a des principes et des contraintes éditoriales disciplinaires) et  épistémiques (qui demandent, produisent dans un environnement adapté, utilisent et font de la curation de ressources) 
+Ces communautés produisent des demandes d'exercices ou d'activité ou de POC, participent au développement des exercices, activités ou POC, les utilisent et font de la curation de ces ressources.  
 
 * Pour l'instant il y a 4-5 embryons de communautés possibles 
     * **Maths**   
